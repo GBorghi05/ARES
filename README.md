@@ -39,3 +39,11 @@ Exibe todos os astronautas atualmente em missão.
 
 ### retornar_astronauta()
 Identifica o astronauta com mais tempo em Marte, realiza seu retorno e adiciona um substituto.
+
+## Dados Utilizados
+
+O sistema foi inicializado com 30 astronautas fictícios.
+
+Cada astronauta possui:
+- Nome
+- Dias em Marte
